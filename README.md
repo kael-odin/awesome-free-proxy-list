@@ -25,17 +25,17 @@ curl -s https://raw.githubusercontent.com/kael-odin/awesome-free-proxy-list/main
 ## 📊 实时统计
 
 <!-- STATS:START -->
-数据更新（UTC）：**2026-12-09T11:13:51+00:00**
+数据更新（UTC）：**2026-12-09T11:38:05+00:00**
 
-> 🏆 **信任锚点：5 个** — fast ∩ 高匿 ∩ 连续存活 ≥2 天，成功率最高的子集 [`proxies/top-trusted.txt`](proxies/top-trusted.txt) （新环境 streak 未积累之前可能为 0）。
+> 🏆 **信任锚点：8 个** — fast ∩ 高匿 ∩ 连续存活 ≥2 天，成功率最高的子集 [`proxies/top-trusted.txt`](proxies/top-trusted.txt) （新环境 streak 未积累之前可能为 0）。
 
 | 类型 | 可用 | 候选总数 |
 |---|---:|---:|
-| HTTP | 211 | 2000 |
-| HTTPS | 29 | 2000 |
-| SOCKS4 | 94 | 2000 |
-| SOCKS5 | 172 | 2000 |
-| 全部 | 424 | 6000 |
+| HTTP | 161 | 211 |
+| HTTPS | 15 | 211 |
+| SOCKS4 | 73 | 94 |
+| SOCKS5 | 68 | 172 |
+| 全部 | 285 | 477 |
 <!-- STATS:END -->
 
 > 由 `scripts/update.py` 每次运行自动注入，无需手动维护。免费代理存活以分钟到小时计，数字每次运行自然波动。
